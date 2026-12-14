@@ -12,13 +12,18 @@
 - stats.py
 - temperature.py
 - wordcount_v1.py
+- wordcount_v2.py
+- wordcount.py
+- sample.txt
 ## 运行方式
 - python hello.py
+## wordcount.py用法
+- python wordcount.py sample.txt
 ## 第一周进度清单
 - [x] Day1
 - [x] Day2
 - [x] Day3
 - [x] Day4
 - [x] Day5
-- [ ] Day6
-- [ ] Day7
+- [x] Day6
+- [x] Day7

@@ -1,0 +1,5 @@
+Learning Python takes time. Every day you write a little code, and every day the code gets better.
+
+Code is not magic. Code is a skill. A skill grows with practice, and practice grows with patience. Python is a good first language because you can read the code like English.
+
+Practice a little code every day. Write the code, run the code, fix the errors, and write a little more. That is how Python becomes easy.
